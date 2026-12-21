@@ -23,8 +23,8 @@ header h1 {
 	font-size: 16px;
 	text-decoration: underline;
 	font-weight: normal;
-	text-underline-offset: 2px;
-	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+	text-decoration-thickness: 1px;
 	text-align: center;
 	width: 100vw;
 	display: flex;
@@ -61,14 +61,14 @@ header h1 {
 	font-size: 16px;
 	text-decoration: underline;
 	font-weight: normal;
-	text-underline-offset: 2px;
-	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+	text-decoration-thickness: 1px;
 }
 
 a {
 	color: black;
-	text-underline-offset: 2px;
-	text-decoration-thickness: 1.5px;
+	text-underline-offset: 3px;
+	text-decoration-thickness: 1px;
 }
 
 .poster,
@@ -130,6 +130,7 @@ li {
 
 .people li {
 	line-height: 1.5;
+	font-size: 12px;
 	/*padding-left: 25px;*/
 }
 
@@ -156,7 +157,7 @@ li {
 }
 
 .poster {
-	top: 40px;
+	top: 50px;
 	left: 0;
 }
 
