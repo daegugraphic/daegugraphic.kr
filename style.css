@@ -12,6 +12,16 @@
   font-display: swap;
 }
 
+html, body {
+  -ms-overflow-style: none;      /* IE, 구버전 Edge */
+  scrollbar-width: none;         /* Firefox */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;                 /* Chrome, Safari, Opera */
+}
+
 header {
 	height: 50px;
 	position: fixed;
@@ -33,10 +43,30 @@ header h1 {
 	height: 50px;
 }
 
+h2 {
+	font-weight: normal;
+	font-size: 16px;
+	text-align: center;
+}
+
 .intro {
 	padding: 50px 10px 0 10px;
-  column-count: 2;        
-  column-gap: 10px;  
+	display: grid;
+  grid-template-columns: repeat(3, 1fr);      
+  gap: 10px;  
+}
+
+.intro img {
+	width: 100%;
+}
+
+
+.intro ol {
+	margin-top: 16px;
+}
+
+.intro ol li {
+	line-height: 1.4;
 }
 
 .all {
@@ -141,7 +171,11 @@ li {
 @media screen and (max-width: 900px) {
 
 .intro {
-  column-count: 1;        
+	grid-template-columns: 1fr;   
+}
+
+.intro img {
+	margin-bottom: 10px;
 }
 
 .all {
