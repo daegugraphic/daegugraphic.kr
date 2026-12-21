@@ -48,14 +48,13 @@ header h1 {
 
 .all img {
 	width: calc((100vw - 70px )/ 6);
+	margin-bottom: 10px;
+	box-shadow: 0px 0px 1px 0.5px lightgray;
 }
 
 .all img:hover {
 	opacity: 50%;
 }
-
-
-
 
 .info h1 {
 	font-size: 16px;
@@ -93,7 +92,7 @@ a {
 
 .poster img {
 	width: calc(50vw - 20px);
-	box-shadow: 0px 0px 2px 1px lightgray;
+	box-shadow: 0px 0px 1px 0.5px lightgray;
 }
 
 .info div {
@@ -123,6 +122,11 @@ li {
 /*.info ul {
 	margin-top: 16px;
 }*/
+
+.people h1,
+.caption h1 {
+	line-height: 1.5;
+}
 
 .people ul {
 	/*margin-top: 16px;*/
