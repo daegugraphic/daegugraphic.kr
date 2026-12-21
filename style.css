@@ -1,0 +1,173 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	word-break: keep-all;
+	font-family: helvetica, sans-serif;
+}
+
+@font-face {
+  font-family: 'eulyoo';
+  src: url('eulyoo1945-regular.woff') format('woff');
+  font-display: swap;
+}
+
+header {
+	height: 50px;
+	position: fixed;
+	z-index: 2;
+	background-color: white;
+}
+
+header h1 {
+	font-size: 16px;
+	text-decoration: underline;
+	font-weight: normal;
+	text-underline-offset: 2px;
+	text-decoration-thickness: 1.5px;
+	text-align: center;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 50px;
+}
+
+.intro {
+	padding: 50px 10px 0 10px;
+  column-count: 2;        
+  column-gap: 10px;  
+}
+
+.all {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+	padding-top: 20px;
+}
+
+.all img {
+	width: calc((100vw - 70px )/ 6);
+}
+
+.all img:hover {
+	opacity: 50%;
+}
+
+
+
+
+.info h1 {
+	font-size: 16px;
+	text-decoration: underline;
+	font-weight: normal;
+	text-underline-offset: 2px;
+	text-decoration-thickness: 1.5px;
+}
+
+a {
+	color: black;
+	text-underline-offset: 2px;
+	text-decoration-thickness: 1.5px;
+}
+
+.poster,
+.info {
+	position: absolute;
+	width: 50vw;
+	height: 100dvh;
+}
+
+.poster {
+	top: 50px;
+	left: 0;
+	/*background-color: lightblue;*/
+	padding: 10px;
+}
+
+.info {
+	top: 50px;
+	left: 50dvw;
+	/*background-color: lightcoral;*/
+}
+
+.poster img {
+	width: calc(50vw - 20px);
+	box-shadow: 0px 0px 2px 1px lightgray;
+}
+
+.info div {
+	display: flex;
+}
+
+.caption, .people {
+	width: 50%;
+	padding: 10px;
+}
+
+.quote p {
+	font-family: eulyoo;
+	text-align: center;
+	padding: 10px;
+	padding-bottom: 20px;
+}
+
+p {
+	line-height: 1.4;
+}
+
+li {
+	list-style: none;
+}
+
+/*.info ul {
+	margin-top: 16px;
+}*/
+
+.people ul {
+	/*margin-top: 16px;*/
+}
+
+.people li {
+	line-height: 1.5;
+	/*padding-left: 25px;*/
+}
+
+@media screen and (max-width: 900px) {
+
+.intro {
+  column-count: 1;        
+}
+
+.all {
+	padding-top: 20px;
+}
+
+.all img {
+	width: calc((100vw - 30px )/ 2);
+	margin-bottom: 10px;
+}
+
+.poster,
+.info {
+	position: relative;
+	width: 100vw;
+	height: auto;
+}
+
+.poster {
+	top: 40px;
+	left: 0;
+}
+
+.poster img {
+	width: calc(100vw - 20px);
+}
+
+.info {
+	top: auto;
+	left: 0;
+	margin-top: 40px;
+}
+
+}
