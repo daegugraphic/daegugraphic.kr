@@ -29,7 +29,9 @@ header {
 	background-color: white;
 }
 
-h1 {
+header h1,
+.all h1,
+.photo h1 {
 	display: block;
 	width: 100vw;
 	font-size: 16px;
